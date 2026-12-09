@@ -1,0 +1,8 @@
+flowchart TB
+    UI["1. Interfața grafică (UI)<br/>Catalog • Căutare • Formulare"]
+    LOGIC["2. Logica aplicației<br/>Validare • Reguli împrumut • Retur"]
+    DATA["3. Stratul de date<br/>Cărți • Cititori • Împrumuturi"]
+    DB[("Baza de date")]
+    UI -->|"Comenzi și date"| LOGIC
+    LOGIC -->|"Citire / actualizare"| DATA
+    DATA --> DB
