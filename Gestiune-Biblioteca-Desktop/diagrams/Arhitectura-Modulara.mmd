@@ -1,8 +1,9 @@
 flowchart TB
-    UI["1. Interfața grafică (UI)<br/>Catalog • Căutare • Formulare"]
-    LOGIC["2. Logica aplicației<br/>Validare • Reguli împrumut • Retur"]
-    DATA["3. Stratul de date<br/>Cărți • Cititori • Împrumuturi"]
+    UI["Interfața grafică<br/>Catalog • Căutare • Formulare"]
+    LOGIC["Logica aplicației<br/>Verificarea datelor • Împrumut • Retur"]
+    DATA["Acces la date<br/>Cărți • Cititori • Împrumuturi"]
     DB[("Baza de date")]
-    UI -->|"Comenzi și date"| LOGIC
-    LOGIC -->|"Citire / actualizare"| DATA
+
+    UI -->|"Solicitări și informații"| LOGIC
+    LOGIC -->|"Citire și modificare"| DATA
     DATA --> DB
