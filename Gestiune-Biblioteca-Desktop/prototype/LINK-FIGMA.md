@@ -1,10 +1,10 @@
-# Prototip Figma
+# Machetele interfeței
 
-[Deschide proiectul Gestiune Biblioteca Desktop](https://www.figma.com/design/r7OSbpyDJdZGPaRCkb0M3I/Gestiune-Biblioteca-Desktop)
+Fișierul de proiectare: [Biblioteca – interfață desktop](https://www.figma.com/design/r7OSbpyDJdZGPaRCkb0M3I/Gestiune-Biblioteca-Desktop)
 
-Prototipul este organizat în ecrane pentru:
-1. Catalogul principal al cărților.
-2. Formularul de adăugare a unei cărți.
-3. Formularul de înregistrare a unui împrumut sau retur.
+În fișier sunt prezentate trei ecrane:
+1. **Catalog** – lista cărților și opțiunile de căutare.
+2. **Adăugare carte** – formularul pentru introducerea datelor unei cărți.
+3. **Împrumut și retur** – formularul pentru evidența circulației cărților.
 
-Notă: legăturile interactive dintre ecrane trebuie verificate și conectate în modul Prototype din Figma.
+Machetele reprezintă aspectul propus al aplicației. Funcționarea butoanelor și legăturile dintre ecrane trebuie configurate separat în modul Prototype.
