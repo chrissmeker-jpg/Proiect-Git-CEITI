@@ -1,30 +1,33 @@
-# Gestiune-Biblioteca-Desktop
+# Biblioteca – Evidența cărților și împrumuturilor
 
-Proiect de proiectare a unei aplicații desktop pentru evidența fondului de carte și gestionarea împrumuturilor într-o bibliotecă.
+Proiect de analiză și proiectare pentru o aplicație desktop destinată activității unei biblioteci.
 
-## Scopul proiectului
-Aplicația urmărește simplificarea activităților bibliotecii printr-o interfață clară și organizarea informațiilor despre cărți, cititori și împrumuturi.
+## Scop
+Aplicația propusă ajută bibliotecarul să țină evidența cărților, a cititorilor și a împrumuturilor. Interfața este împărțită în secțiuni simple, astfel încât operațiile uzuale să poată fi găsite rapid.
 
-## Funcționalități
-- Vizualizarea catalogului de cărți.
-- Căutarea și filtrarea după titlu, autor sau categorie.
-- Adăugarea și editarea cărților.
-- Gestionarea cititorilor.
-- Înregistrarea împrumuturilor și returnărilor.
-- Consultarea istoricului împrumuturilor.
+## Funcții prevăzute
+- afișarea catalogului de cărți;
+- căutarea după titlu, autor și categorie;
+- adăugarea și modificarea informațiilor despre cărți;
+- evidența cititorilor;
+- înregistrarea împrumuturilor și a retururilor;
+- consultarea istoricului împrumuturilor.
 
-## Arhitectură
-1. **Interfața grafică (UI):** catalog, căutare și formulare.
-2. **Logica aplicației:** validarea datelor și regulile pentru împrumut/retur.
-3. **Stratul de date:** stocarea cărților, cititorilor și împrumuturilor.
+## Organizarea aplicației
+1. **Interfața grafică** – afișează catalogul și formularele de lucru.
+2. **Logica aplicației** – verifică datele introduse și aplică regulile de împrumut.
+3. **Datele** – păstrează informațiile despre cărți, cititori și operațiile efectuate.
 
-## Prototip Figma
-[Deschide proiectul Figma](https://www.figma.com/design/r7OSbpyDJdZGPaRCkb0M3I/Gestiune-Biblioteca-Desktop)
+## Proiectarea interfeței
+Machetele pentru catalog, adăugarea unei cărți și înregistrarea unui împrumut sunt disponibile în [fișierul Figma](https://www.figma.com/design/r7OSbpyDJdZGPaRCkb0M3I/Gestiune-Biblioteca-Desktop).
 
-## Structura proiectului
-- `docs/` – documentația tehnică.
-- `diagrams/` – diagramele UML și arhitectura.
-- `prototype/` – linkul către prototipul Figma.
+## Conținutul directorului
+- `docs/` – descrierea cerințelor și a structurii aplicației;
+- `diagrams/` – reprezentările grafice ale funcțiilor și arhitecturii;
+- `prototype/` – informații despre machetele interfeței.
 
-## Instrumente
-Figma, Git și GitHub.
+## Instrumente folosite
+Figma pentru machete și Git/GitHub pentru organizarea versiunilor proiectului.
+
+## Stadiul lucrării
+Acest repository conține documentația și machetele de proiectare. Implementarea aplicației desktop și conectarea funcțiilor din prototip reprezintă etape separate.

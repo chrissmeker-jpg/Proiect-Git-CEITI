@@ -1,39 +1,47 @@
-# Documentația tehnică
+# Documentația aplicației „Biblioteca”
 
 ## 1. Introducere
-Gestiune-Biblioteca-Desktop este conceptul unei aplicații desktop destinate evidenței fondului de carte și a împrumuturilor.
+Lucrarea prezintă proiectarea unei aplicații desktop pentru evidența cărților și gestionarea împrumuturilor într-o bibliotecă.
 
-## 2. Scop
-Scopul aplicației este organizarea informațiilor despre cărți și cititori și simplificarea înregistrării împrumuturilor și returnărilor.
+## 2. Scopul aplicației
+Aplicația urmărește să organizeze informațiile despre fondul de carte și cititori și să simplifice evidența cărților împrumutate și returnate.
 
 ## 3. Descriere generală
-Aplicația este destinată în principal bibliotecarului. Interfața include catalogul, formulare pentru cărți și o zonă de gestionare a împrumuturilor și retururilor.
+Utilizatorul principal este bibliotecarul. Acesta lucrează cu un catalog de cărți, cu datele cititorilor și cu înregistrările de împrumut. Interfața propusă cuprinde trei zone principale: catalogul, formularul de adăugare a unei cărți și formularul pentru împrumut sau retur.
 
 ## 4. Cerințe funcționale
-- CF1: Sistemul afișează catalogul cărților.
-- CF2: Sistemul permite căutarea și filtrarea cărților.
-- CF3: Bibliotecarul poate adăuga și edita cărți.
-- CF4: Bibliotecarul poate gestiona cititorii.
-- CF5: Bibliotecarul poate înregistra un împrumut.
-- CF6: Bibliotecarul poate înregistra returnarea unei cărți.
-- CF7: Sistemul permite consultarea istoricului împrumuturilor.
+- **CF1.** Afișarea listei de cărți din catalog.
+- **CF2.** Căutarea cărților după titlu, autor sau categorie.
+- **CF3.** Adăugarea unei cărți noi și modificarea datelor existente.
+- **CF4.** Înregistrarea și actualizarea datelor cititorilor.
+- **CF5.** Înregistrarea unui împrumut pentru o carte disponibilă.
+- **CF6.** Înregistrarea returnării unei cărți.
+- **CF7.** Afișarea istoricului împrumuturilor.
 
 ## 5. Cerințe non-funcționale
-- CNF1: Interfața trebuie să fie clară și ușor de utilizat.
-- CNF2: Datele introduse trebuie validate.
-- CNF3: Informațiile trebuie păstrate în mod organizat.
-- CNF4: Funcțiile principale trebuie să fie ușor accesibile.
+- **CNF1.** Interfața trebuie să fie clară și ușor de înțeles.
+- **CNF2.** Câmpurile obligatorii trebuie verificate înainte de salvare.
+- **CNF3.** Datele trebuie păstrate într-o structură organizată.
+- **CNF4.** Mesajele de eroare trebuie să indice ce informație trebuie corectată.
 
 ## 6. Arhitectura modulară
-- **Interfața grafică (UI):** afișează informațiile și preia comenzile utilizatorului.
-- **Logica aplicației:** verifică datele și aplică regulile de împrumut și retur.
-- **Stratul de date:** păstrează informațiile despre cărți, cititori și împrumuturi.
+Aplicația este împărțită în trei părți:
+- **Interfața grafică** – primește comenzile utilizatorului și afișează informațiile.
+- **Logica aplicației** – verifică datele și controlează operațiile de împrumut și retur.
+- **Stratul de date** – gestionează informațiile despre cărți, cititori și împrumuturi.
 
-## 7. Diagrama UML
-Diagrama cazurilor de utilizare se găsește în `diagrams/UML-Use-Case.mmd`.
+Separarea acestor părți permite modificarea interfeței fără a schimba direct modul de păstrare a datelor.
 
-## 8. Prototipul
-Prototipul Figma include ecranele pentru catalog, adăugarea unei cărți și înregistrarea unui împrumut/retur. Linkul este în `prototype/LINK-FIGMA.md`.
+## 7. Diagrama cazurilor de utilizare
+Fișierul `diagrams/UML-Use-Case.mmd` prezintă actorii și principalele operații prevăzute. Bibliotecarul gestionează catalogul și împrumuturile, iar cititorul poate consulta catalogul și istoricul.
+
+## 8. Machetele interfeței
+Machetele sunt realizate în Figma și includ:
+1. catalogul cărților;
+2. formularul de adăugare a unei cărți;
+3. formularul de înregistrare a unui împrumut sau retur.
+
+Linkul către fișier se găsește în `prototype/LINK-FIGMA.md`.
 
 ## 9. Concluzie
-Proiectul prezintă etapele de proiectare a unei aplicații desktop, de la identificarea funcționalităților și proiectarea interfeței până la documentarea arhitecturii și organizarea fișierelor cu Git și GitHub.
+Proiectarea stabilește funcțiile de bază ale unei aplicații pentru bibliotecă, modul de organizare a componentelor și aspectul principalelor ecrane. Următoarea etapă este implementarea funcțiilor și verificarea lor.
