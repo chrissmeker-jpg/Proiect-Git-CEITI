@@ -1,0 +1,24 @@
+flowchart LR
+    B[Bibliotecar]
+    C[Cititor]
+    subgraph S["Sistem: Gestiunea unei biblioteci"]
+      U1((Autentificare))
+      U2((Vizualizare catalog))
+      U3((Căutare și filtrare cărți))
+      U4((Adăugare / editare carte))
+      U5((Gestionare cititori))
+      U6((Înregistrare împrumut))
+      U7((Înregistrare retur))
+      U8((Vizualizare istoric))
+    end
+    B --- U1
+    B --- U2
+    B --- U3
+    B --- U4
+    B --- U5
+    B --- U6
+    B --- U7
+    B --- U8
+    C --- U2
+    C --- U3
+    C --- U8
